@@ -7,10 +7,10 @@ on:
 
 jobs:
   hej:
-    runs-on: ubuntu:latest
+    runs-on: ubuntu-latest
     steps:
       - name: Hilsen
-        run: echo "Hej fra Github Actions!"
+        run: echo "Hallo fra Github Actions!"
       
       - name: Skriv info
         run: |
