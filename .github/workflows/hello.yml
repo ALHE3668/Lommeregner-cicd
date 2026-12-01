@@ -1,0 +1,26 @@
+name: mit første workflow
+
+on: 
+  push:
+  workflow_dispatch:
+  
+
+jobs:
+  hej:
+    runs-on: ubuntu:latest
+    steps:
+      - name: Hilsen
+        run: echo "Hej fra Github Actions!"
+      
+      - name: Skriv info
+        run: |
+          echo "Repo   : ${{ github.repository }}"
+          echo "Branch : ${{ github.ref_name }}"
+          echo "Commit : ${{ github.sha }}"
+          echo "User   : ${{ github.event_name}} af ${{ github.actor }}"
+          
+      - name: Runner info
+        run: |
+          uname -Actionsdotnet --list-sdks
+          docker --version
+            
