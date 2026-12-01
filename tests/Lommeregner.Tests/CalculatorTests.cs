@@ -32,6 +32,12 @@ public class CalculatorTests {
 		Assert.Equal(6, resultat);
 	}
 
+	[Fact]
+	public void Subtract_LilleMinusStor_ReturnererDifferensen() {
+		int resultat = _calculator.Subtract(3, 12);
+
+		Assert.Equal(-9, resultat);
+	}
 	/// <summary>
 	/// [Theory] + [InlineData] = samme test køres flere gange med forskellige data.
 	/// Hver InlineData-linje tæller som én test i testrapporten.
