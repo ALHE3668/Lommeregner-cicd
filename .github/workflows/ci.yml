@@ -14,10 +14,12 @@ jobs:
       - name: Hent koden
         uses: actions/checkout@v6
         
-      - name: Installer .net 10 og hent afhængigheder
-        uses: actions/setup-dotnet
+      - name: Installer .net 10
+        uses: actions/setup-dotnet@6
         with: 
           dotnet-version: '10.0.x'
+          
+      - name: Hent afhængigheder
         run: dotnet restore
         
       - name: Build 
