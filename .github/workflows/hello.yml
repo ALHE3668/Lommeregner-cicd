@@ -1,4 +1,4 @@
-name: mit første workflow
+name: info workflow
 
 on: 
   push:
@@ -6,11 +6,11 @@ on:
   
 
 jobs:
-  hej:
+  hejsa:
     runs-on: ubuntu-latest
     steps:
       - name: Hilsen
-        run: echo "Hallo fra Github Actions!"
+        run: echo "Hilsen fra Github Actions!"
       
       - name: Skriv info
         run: |
@@ -21,6 +21,7 @@ jobs:
           
       - name: Runner info
         run: |
-          uname -Actionsdotnet --list-sdks
+          uname -a 
+          dotnet --list-sdks
           docker --version
             
