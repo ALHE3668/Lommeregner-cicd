@@ -21,6 +21,7 @@ jobs:
           
       - name: Runner info
         run: |
-          uname -Actionsdotnet --list-sdks
+          uname -a 
+          dotnet --list-sdks
           docker --version
             
