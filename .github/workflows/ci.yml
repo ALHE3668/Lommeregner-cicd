@@ -8,7 +8,8 @@ on:
 
 jobs:
   build-and-test:
-  runs-on: ubuntu-latest
+    name: Build og test
+    runs-on: ubuntu-latest
     steps:
       - name: Hent koden
         uses: actions/checkout@v6
@@ -23,6 +24,6 @@ jobs:
         run: dotnet build --configuration Release --no-restore
 
       - name: test
-        run dotnet test --configuration Release --no-restore
+        run: dotnet test --configuration Release --no-restore
       
       
