@@ -15,13 +15,13 @@ public class CalculatorTests {
 	/// <summary>[Fact] = en test uden parametre.</summary>
 	[Fact]
 	public void Add_ToPositiveTal_ReturnererSummen() {
-		// Arrange
+		// Arrange:
 		int a = 2, b = 3;
 
-		// Act
+		// Act:
 		int resultat = _calculator.Add(a, b);
 
-		// Assert
+		// Assert:
 		Assert.Equal(5, resultat);
 	}
 
