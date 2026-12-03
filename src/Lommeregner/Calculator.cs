@@ -2,6 +2,7 @@
 
 /// <summary>
 /// En meget simpel lommeregner, der kun understøtter addition og subtraktion.
+/// Fokus er ikke på lommeregneren, men på brug af Github Actions
 /// </summary>
 /// <remarks>
 /// Klassen indeholder KUN regnelogik og ingen Console-kald (input/output).
