@@ -56,7 +56,7 @@ jobs:
       # Gemmer testrapporten som "artifact" - også hvis testene fejlede
       - name: Gem testresultater
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: testresultater
           path: TestResults
