@@ -27,17 +27,20 @@ public class CalculatorTests {
 
 	[Fact]
 	public void Subtract_StortMinusLille_ReturnererDifferensen() {
+		//Arrange + Act
 		int resultat = _calculator.Subtract(10, 4);
-
+		//Assert
 		Assert.Equal(6, resultat);
 	}
 
 	[Fact]
 	public void Subtract_LilleMinusStor_ReturnererDifferensen() {
+		//Arrange + Act
 		int resultat = _calculator.Subtract(3, 12);
-
+		//Assert
 		Assert.Equal(-9, resultat);
 	}
+
 	/// <summary>
 	/// [Theory] + [InlineData] = samme test køres flere gange med forskellige data.
 	/// Hver InlineData-linje tæller som én test i testrapporten.
