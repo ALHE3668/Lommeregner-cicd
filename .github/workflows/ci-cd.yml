@@ -51,6 +51,7 @@ jobs:
         run:  echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_ENV"
           
       - name: Byg image
+        run: |
           echo "Image-navn :  $IMAGE"         
           docker build -t "$IMAGE:${{ github.sha }}" -t "$IMAGE:latest" .  
         
