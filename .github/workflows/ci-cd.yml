@@ -38,14 +38,20 @@ jobs:
     name: make-docker-image
     needs: build-and-test
     runs-on: ubuntu-latest
+    
     permissions:
       contents: read
       packages: write
     
     steps:
+      - name: Hent koden
+        uses: actions/checkout@v6 
+        
       - name: Dan image-navn og byg image
         run: |
           echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_ENV"
+          echo "Image-navn :  $IMAGE"
+          echo ""          
           docker build -t "$IMAGE:${{ github.sha }}" -t "$IMAGE:latest" .  
         
       - name: Røgtest
