@@ -47,11 +47,11 @@ jobs:
       - name: Hent koden
         uses: actions/checkout@v6 
         
-      - name: Dan image-navn og byg image
-        run: |
-          echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_ENV"
-          echo "Image-navn :  $IMAGE"
-          echo ""          
+      - name: Dan image-navn 
+        run:  echo "IMAGE=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_ENV"
+          
+      - name: Byg image
+          echo "Image-navn :  $IMAGE"         
           docker build -t "$IMAGE:${{ github.sha }}" -t "$IMAGE:latest" .  
         
       - name: Røgtest
