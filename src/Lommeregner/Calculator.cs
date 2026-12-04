@@ -18,7 +18,7 @@ public class Calculator {
 		return a + b;
 	}
 
-	/// <summary>Trækker det andet tal fra det første.</summary>
+	/// <summary>Trækker det andet tal fra det første.</summary> 
 	/// <param name="a">Tallet der trækkes fra.</param>
 	/// <param name="b">Tallet der trækkes fra <paramref name="a"/>.</param>
 	/// <returns>Differensen <paramref name="a"/> - <paramref name="b"/>.</returns>
