@@ -20,4 +20,4 @@ jobs:
     needs: build
     steps:
       - uses: actions/checkout@v6
-      - run: docker build -t ghcr.io/alhe3668/lommeregner .
+      - run: docker build -t ghcr.io/alhe3668/lommeregner . 
