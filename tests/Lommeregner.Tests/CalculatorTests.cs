@@ -49,6 +49,7 @@ public class CalculatorTests {
 	[InlineData(-2, 3, 1)]
 	[InlineData(0, 0, 0)]
 	[InlineData(-5, -5, -10)]
+	[InlineData(123, 456, 579)]
 	public void Add_ForskelligeTal_ReturnererKorrektSum(int a, int b, int forventet) {
 		Assert.Equal(forventet, _calculator.Add(a, b));
 	}
