@@ -38,6 +38,6 @@ switch (args[1]) {
 		Console.WriteLine(calculator.Subtract(a, b));
 		return 0;
 	default:
-		Console.WriteLine($"Fejl: ukendt operator '{args[1]}'. Brug + eller -.");
+		Console.WriteLine($"Fejl: ukendt operator '{args[1]}'. Brug + eller - ");
 		return 1;
 }
