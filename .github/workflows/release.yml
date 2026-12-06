@@ -32,5 +32,5 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
           
       - run: |
-          docker build -t "$IMAGE:$VERSION"
+          docker build -t "$IMAGE:$VERSION" .
           docker push "$IMAGE:$VERSION" 
