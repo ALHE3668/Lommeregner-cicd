@@ -1,4 +1,4 @@
-name: Rrelease with tag
+name: Release with tag
 
 on:
   push:
